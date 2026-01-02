@@ -1,0 +1,12 @@
+body {
+    margin-left: 20px;
+}
+
+.chat {
+    background-color: aqua;
+    padding: 20px;
+}
+
+.msg {
+    background-color: bisque
+}
